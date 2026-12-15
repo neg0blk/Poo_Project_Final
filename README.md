@@ -1,29 +1,29 @@
 # Sistema de Gerenciamento de Alunos (`pooproject`)
 
-Aplicação desktop desenvolvida em **Java** com interface gráfica em **Swing** para o cadastro e gerenciamento de alunos, utilizando **Hibernate ORM** para persistência de dados em banco **MySQL**[cite: 1].
+Aplicação desktop desenvolvida em **Java** com interface gráfica em **Swing** para o cadastro e gerenciamento de alunos, utilizando **Hibernate ORM** para persistência de dados em banco **MySQL**.
 
-Projeto desenvolvido para a disciplina de **Programação Orientada a Objetos (POO)** na **Universidade Estadual do Piauí (UESPI)**[cite: 1].
+Projeto desenvolvido para a disciplina de **Programação Orientada a Objetos (POO)** na **Universidade Estadual do Piauí (UESPI)**.
 
 ---
 
 ## Funcionalidades
 
-* **Cadastro de Alunos:** Inserção de novos registros (matrícula, nome, data de nascimento, idade, telefone e CPF) com opção de definir a posição na lista local[cite: 1].
-* **Listagem e Busca:** Visualização de todos os alunos cadastrados e pesquisa individual por número de matrícula ou posição[cite: 1].
-* **Atualização de Dados:** Edição de informações cadastrais de alunos existentes[cite: 1].
-* **Exclusão:** Remoção de registros tanto da lista em memória quanto do banco de dados[cite: 1].
-* **Análise Etária:** Identificação rápida do aluno mais novo e do aluno mais velho cadastrados[cite: 1].
-* **Exportação:** Geração de arquivo de texto/CSV (`alunos.txt`) contendo os dados dos alunos[cite: 1].
+- **Cadastro de Alunos:** Inserção de novos registros (matrícula, nome, data de nascimento, idade, telefone e CPF) com opção de definir a posição na lista local.
+- **Listagem e Busca:** Visualização de todos os alunos cadastrados e pesquisa individual por número de matrícula ou posição.
+- **Atualização de Dados:** Edição de informações cadastrais de alunos existentes.
+- **Exclusão:** Remoção de registros tanto da lista em memória quanto do banco de dados.
+- **Análise Etária:** Identificação rápida do aluno mais novo e do aluno mais velho cadastrados.
+- **Exportação:** Geração de arquivo de texto/CSV (`alunos.txt`) contendo os dados dos alunos.
 
 ---
 
 ## Tecnologias Utilizadas
 
-* **Java 25**[cite: 1]
-* **Java Swing** (Interface Gráfica / NetBeans GUI Builder)[cite: 1]
-* **Maven** (Gerenciamento de dependências e build)[cite: 1]
-* **Hibernate ORM 7.4.17** & **Jakarta Persistence 3.2**[cite: 1]
-* **MySQL** (`mysql-connector-j 9.5.0`)[cite: 1]
+- **Java 25**
+- **Java Swing** (Interface Gráfica / NetBeans GUI Builder)
+- **Maven** (Gerenciamento de dependências e build)
+- **Hibernate ORM 7.4.17** & **Jakarta Persistence 3.2**
+- **MySQL** (`mysql-connector-j 9.5.0`)
 
 ---
 
@@ -54,21 +54,21 @@ pooproject/
     │   └── utils/
     │       └── Utils.java                       # Utilitários e validações
     └── resources/
-        └── hibernate.cfg.xml                    # Configuração de conexão com o MySQL[cite: 1]
+        └── hibernate.cfg.xml                    # Configuração de conexão com o MySQL
 ```
 
 ---
 
 ## Pré-requisitos e Configuração
 
-1. **Java JDK 25** (ou compatível) e **Maven** instalados[cite: 1].
-2. **MySQL Server** em execução na porta `3306`[cite: 1].
+1. **Java JDK 25** (ou compatível) e **Maven** instalados.
+2. **MySQL Server** em execução na porta `3306`.
 3. Crie o banco de dados no MySQL antes de iniciar a aplicação:
    ```sql
    CREATE DATABASE pooproject;
    ```
-   *(As tabelas são criadas e atualizadas automaticamente pelo Hibernate através da propriedade `hibernate.hbm2ddl.auto=update`)*[cite: 1].
-4. Caso o seu MySQL utilize usuário ou senha diferentes do padrão (`root` sem senha), edite o arquivo `src/main/resources/hibernate.cfg.xml`[cite: 1]:
+   *(As tabelas são criadas e atualizadas automaticamente pelo Hibernate através da propriedade `hibernate.hbm2ddl.auto=update`)*.
+4. Caso o seu MySQL utilize usuário ou senha diferentes do padrão (`root` sem senha), edite o arquivo `src/main/resources/hibernate.cfg.xml`:
    ```xml
    <property name="hibernate.connection.username">seu_usuario</property>
    <property name="hibernate.connection.password">sua_senha</property>
@@ -89,4 +89,4 @@ cd pooproject
 
 # Compilar e executar
 mvn clean compile exec:java
-```
+```77777
